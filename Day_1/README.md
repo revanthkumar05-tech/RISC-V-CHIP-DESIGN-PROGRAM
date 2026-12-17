@@ -32,7 +32,6 @@
 
 Day 1 covers how a high-level **C program** is compiled into **assembly** and then **machine code**, and how to run and verify it on the **Spike** RISC-V simulator.
 
-[⬆ Back to top](#table-of-contents)
 
 ---
 
@@ -44,7 +43,6 @@ Day 1 covers how a high-level **C program** is compiled into **assembly** and th
 - Understand signed and unsigned integer representation
 - Run and debug programs on the Spike simulator
 
-[⬆ Back to top](#table-of-contents)
 
 ---
 
@@ -59,7 +57,6 @@ Day 1 covers how a high-level **C program** is compiled into **assembly** and th
 | `pk` | Proxy kernel used with Spike |
 | Ubuntu (VirtualBox VM) | Development environment |
 
-[⬆ Back to top](#table-of-contents)
 
 ---
 
@@ -87,7 +84,7 @@ C Program → Compiler → Assembly → Assembler → Machine Code → RISC-V Ha
 | `-march=rv64i` | 64-bit base integer ISA |
 | `-mabi=lp64` | LP64 ABI |
 
-[⬆ Back to top](#table-of-contents)
+
 
 ---
 
@@ -111,7 +108,6 @@ spike pk sum1ton.o
 
 <img src="sum1ton_result.png" alt="sum1ton result" width="700"/>
 
-[⬆ Back to top](#table-of-contents)
 
 ---
 
@@ -140,7 +136,7 @@ riscv64-unknown-elf-objdump -d sum1ton.o | less
 | `-O1` | *(fill from screenshot)* |
 | `-Ofast` | *(fill from screenshot)* |
 
-[⬆ Back to top](#table-of-contents)
+
 
 ---
 
@@ -156,7 +152,7 @@ A program that finds the highest value an unsigned 64-bit integer can hold: **2�
 
 <img src="unsignedHighestnumber.png" alt="unsigned highest output" width="700"/>
 
-[⬆ Back to top](#table-of-contents)
+
 
 ---
 
@@ -172,7 +168,7 @@ A program that finds the highest value a signed 64-bit integer can hold: **2⁶�
 
 <img src="signedHeighest.png" alt="signed highest output" width="700"/>
 
-[⬆ Back to top](#table-of-contents)
+
 
 ---
 
@@ -186,7 +182,6 @@ spike -d pk sum1ton.o
 
 <img src="debugging.png" alt="Spike debugging" width="700"/>
 
-[⬆ Back to top](#table-of-contents)
 
 ---
 
