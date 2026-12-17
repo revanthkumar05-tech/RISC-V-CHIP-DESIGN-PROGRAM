@@ -3,10 +3,6 @@
 # 🚀 RISC-V Chip Design Program
 ## Day 1: Introduction to RISC-V ISA & GNU Compiler Toolchain
 
-![ISA](https://img.shields.io/badge/ISA-RISC--V-blue?style=for-the-badge)
-![Toolchain](https://img.shields.io/badge/Toolchain-GNU%20GCC-orange?style=for-the-badge)
-![Simulator](https://img.shields.io/badge/Simulator-Spike-green?style=for-the-badge)
-![Status](https://img.shields.io/badge/Day%201-Completed-success?style=for-the-badge)
 
 *From C code to RISC-V assembly to machine code.*
 
